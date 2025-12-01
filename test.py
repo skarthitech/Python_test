@@ -5,7 +5,7 @@ def add_two_numbers(num1, num2):
     return num1 + num2
 
 # --- Example Usage ---
-a = 15
+a = 25
 b = 7
 sum_result = add_two_numbers(a, b)
 
